@@ -28,7 +28,7 @@ def train_lof(x: pd.DataFrame, contamination: float) -> tuple[np.ndarray, np.nda
     start = time.time()
 
     model = LocalOutlierFactor(
-        n_neighbors=20,
+        n_neighbors=100,
         contamination=contamination,
         n_jobs=-1,
     )
